@@ -433,6 +433,7 @@ orgs.newOrg('automotive.velocitas', 'eclipse-velocitas') {
       ],
     },
     orgs.newRepo('vehicle-model-cpp') {
+      archived: true,
       allow_update_branch: false,
       description: "vehicle-model-cpp",
       has_wiki: false,
@@ -472,6 +473,7 @@ orgs.newOrg('automotive.velocitas', 'eclipse-velocitas') {
       ],
     },
     orgs.newRepo('vehicle-model-python') {
+      archived: true,
       allow_update_branch: false,
       description: "vehicle-model-python",
       has_wiki: false,
